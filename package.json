@@ -1,0 +1,25 @@
+{
+  "name": "ghoststack",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "docker compose -f docker-compose.dev.yml up",
+    "up": "docker compose up -d",
+    "down": "docker compose down",
+    "build": "npm run build --workspaces",
+    "db:migrate": "npm run migrate --workspace=packages/orchestrator",
+    "setup": "node scripts/setup.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "pino-pretty": "^13.1.3"
+  }
+}

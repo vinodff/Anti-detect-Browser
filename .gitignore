@@ -1,0 +1,54 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+dist/
+.next/
+out/
+build/
+
+# Data (never commit profile data, browser sessions, cookies, or media)
+# Unanchored so it matches packages/worker/data/ too, not just root /data/.
+data/
+profiles/
+browser-data/
+browser-data-chrome/
+**/data/
+**/.ghoststack/
+dump.rdb
+*.rdb
+
+# Secrets (belt-and-suspenders — .env already covers these)
+*.pem
+*.key
+secrets.json
+**/credentials*.json
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/settings.json
+.idea/
+*.iml
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Docker
+.dockerignore
+
+# Temp
+*.tmp
+*.temp
+.gstack/
